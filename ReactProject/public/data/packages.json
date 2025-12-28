@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "تور دبی ۵ شب و ۶ روز",
+    "date": "۱۵ اسفند تا ۲۰ اسفند",
+    "oldprice": "۲۵,۰۰۰,۰۰۰",
+    "price": "۱۹,۹۰۰,۰۰۰",
+    "rating": 4.8,
+    "badge": "پرفروش",
+    "offer": "۲۰٪ تخفیف",
+    "img": "/images/dubai-tour.jpg"
+  },
+  {
+    "id": 2,
+    "title": "تور استانبول ۴ شب",
+    "date": "۱۰ فروردین تا ۱۴ فروردین",
+    "oldprice": "۱۸,۵۰۰,۰۰۰",
+    "price": "۱۴,۹۰۰,۰۰۰",
+    "rating": 4.6,
+    "badge": "محبوب",
+    "offer": "",
+    "img": "/images/istanbul-tour.jpg"
+  },
+  {
+    "id": 3,
+    "title": "تور آنکارا ویژه نوروز",
+    "date": "۵ فروردین تا ۱۲ فروردین",
+    "oldprice": "۲۲,۰۰۰,۰۰۰",
+    "price": "۱۸,۵۰۰,۰۰۰",
+    "rating": 4.9,
+    "offer": "۳۰٪ تخفیف",
+    "img": "/images/ankara-tour.jpg"
+  },
+  {
+    "id": 4,
+    "title": "تور تایلند ۷ شب",
+    "date": "۲۰ فروردین تا ۲۷ فروردین",
+    "oldprice": "۴۵,۰۰۰,۰۰۰",
+    "price": "۳۹,۹۰۰,۰۰۰",
+    "rating": 4.7,
+    "badge": "پرفروش",
+    "img": "/images/thailand-tour.jpg"
+  }
+]

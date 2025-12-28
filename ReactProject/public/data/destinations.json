@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "دبی",
+    "img": "/images/dubai.jpg"
+  },
+  {
+    "id": 2,
+    "title": "استانبول",
+    "img": "/images/istanbul.jpg"
+  },
+  {
+    "id": 3,
+    "title": "آنکارا",
+    "img": "/images/ankara.jpg"
+  },
+  {
+    "id": 4,
+    "title": "تایلند",
+    "img": "/images/thailand.jpg"
+  }
+]
